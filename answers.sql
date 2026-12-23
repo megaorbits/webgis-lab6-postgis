@@ -1,6 +1,9 @@
 -- ============================================================================
--- Web GIS Lab: Spatial SQL with PostGIS (NYC)
--- File: answers.sql
+-- Web GIS Lab 6: Spatial SQL with PostGIS (NYC)
+-- Student: Muhammad Ahmad
+-- Roll No: 538160
+-- Course:  Web GIS, MS Remote Sensing and GIS (IGIS, SCEE, NUST)
+-- File:    answers.sql
 -- ============================================================================
 
 -- Task 1: Create a spatial database and verify PostGIS
@@ -169,7 +172,7 @@ SELECT 100.0 * Sum(popn_white) / Sum(popn_total) AS white_pct,
 FROM nyc_census_blocks;
 
 -- Task 10: Part F - Spatial indexing (drop index, benchmark, recreate index, VACUUM ANALYZE, benchmark)
-DROP INDEX nyc_census_blocks_geom_idx;
+DROP INDEX IF EXISTS nyc_census_blocks_geom_idx;
 
 EXPLAIN ANALYZE
 SELECT count(blocks.blkid)

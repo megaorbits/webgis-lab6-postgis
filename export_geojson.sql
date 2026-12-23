@@ -1,3 +1,5 @@
+-- Student: Muhammad Ahmad | Roll No: 538160
+-- Task 12: Export nbhd_density as GeoJSON FeatureCollection (WGS84 / EPSG:4326)
 SELECT json_build_object(
   'type', 'FeatureCollection',
   'features', json_agg(
